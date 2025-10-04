@@ -1,1 +1,5 @@
 # comandos
+
+
+cambio
+fghjkl
